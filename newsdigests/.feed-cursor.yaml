@@ -1,205 +1,218 @@
-last_run_date: '2026-11-30'
-last_summary_file: content/newsdigests/2026-11-30-daily-digest.md
-notes: 'Window on/after 2026-11-29 (UTC) minus 11-23..11-29 digest URLs (198). 0 transcripts. 28 refs (all blog). Lead: Anthropic lattice-cryptanalysis rumour (Curran tweet, Lattice Frontier panel renamed,
-  CIRG formed, Aaronson "Every call"); Huang congressional hearings 12-1/12-3; BIS chip loophole; LW Comments on Anthropic Strategy; React2Keys. Guardian RSS 403; Axios feed 404. Verifier 53 spans, 4 misses
-  = panel titles from the GitHub commit diff (verified in diff). Scripts in /tmp/dd1130-scripts.'
+last_run_date: '2026-12-01'
+last_summary_file: content/newsdigests/2026-12-01-daily-digest.md
+notes: 'Window on/after 2026-11-30 (UTC) minus 11-24..11-30 digest URLs (195). 1 transcript (Tom Lee). 46 refs (45 blog, 1 video). Lead: Amodei Pace the Frontier pt 2 (pretraining delayed to Jan, 14-day
+  RSI wait), OpenAI superintelligence limits, UK PM Manchester Compact; Anthropic lattice papers (github formal-math) + CIRG; AI-enabled gov attacks (DWP, Canada, CISA AOF advisory, College Board); Huang
+  statement; Cursor->Grok Build. Guardian RSS 403; Axios 404. Verifier 69 spans, 1 miss = GOV.UK headline (h1 not in corpus). All 46 refs HTTP 200. Scripts in /tmp/dd1201-scripts.'
 sources:
   Anthropic:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: engineering newest 11-25; news 11-20; research 11-25; red.anthropic.com 11-16. No cryptanalysis post as of 08:40 ET.
+    notes: news 11-20, engineering 11-25, red 11-16. Lattice papers live on github.com/anthropics/formal-math/lattices (not anthropic.com); announced via X post 2127538548119339339.
   OpenAI Alignment (misalignment reports):
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: RSS newest 11-12.
   claude.dev:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 11-24.
   Jack Clark / Import AI:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-23.
+    notes: 483 (11-30) not used.
   OpenAI:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: RSS newest 11-24.
+    posts_found: 1
+    urls:
+    - https://openai.com/index/people-must-remain-in-control-of-the-future
+    notes: RSS newest 11-30.
   Google:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: Keyword newest 11-26, AI 11-20, Dev 11-23.
+    posts_found: 1
+    urls:
+    - https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+    notes: Keyword newest 12-01; Antigravity/Varun interview not used.
   Google Cloud Blog:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-24.
+    notes: ADK NL2SQL, infra roundup, GKE agent governance not used.
   PyTorch Foundation:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-26.
+    notes: TLX.ops not used.
   DeepMind:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 11-24.
   NVIDIA:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: blogs/newsroom newest 11-26; dev 11-25.
+    posts_found: 2
+    urls:
+    - https://blogs.nvidia.com/blog/open-model-risk-management-framework/
+    - https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference
+    notes: 'GTC DC 12-01: nine blog posts; GeoNeMo, Aerial, Groq 3 LPX QEC, OpenShell not used.'
   Cursor:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-13.
+    notes: blog newest 11-13; Grok Build announced on grok.com/news.
   BAIR:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 11-09.
   One Useful Thing:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 11-09.
+    posts_found: 1
+    urls:
+    - https://www.oneusefulthing.org/p/the-organizational-ai-gap
+    notes: newest 11-30.
   Addy Osmani:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: Medium newest 08-22.
   Stack Overflow:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-27.
+    notes: 12-01 podcast page not used.
   Rundown:
-    last_success: '2026-11-30'
-    consecutive_failures: 0
-    posts_found: 1
-    urls:
-    - https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target
-    notes: 11-27 quantum-gravity issue already covered 11-27.
-  Hacker News:
-    last_success: '2026-11-30'
-    consecutive_failures: 0
-    posts_found: 5
-    urls:
-    - https://twitter.com/AndrewCurran_/status/2127127873802911864
-    - https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3
-    - https://cirg.org/
-    - https://ailately.com/articles/chip-smuggling-route-to-china
-    - https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias
-    notes: 'Algolia created_at_i>1795910400 (2026-11-29T00:00Z), points>80. Skipped: dwarf planet (post dated 11-11), Antigravity 4x quota issue (opened 11-26), TrojanMaxxing (arXiv 11-20), Looped Models
-      (arXiv 11-25), Gemini ban tweet/bannedfromgoogle (undated), torrentfreak Nvidia books (fetch failed), reddit Claude-ML (blocked).'
-  Lobsters:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: 11-29 agent-cybernetics arXiv (May paper) not used.
+    notes: AI slowdown round 2 (12-01) not used.
+  Hacker News:
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 2
+    urls:
+    - https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
+    - https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+    notes: 'Algolia created_at_i>1795996800 (2026-11-30T00:00Z), points>80; 62 hits. Not used: micjm condescension Elo, weights-as-code, agent harness guide, Hetzner inference, DoorDash, older reposts (lucumr
+      11-28, boristane 10-10, Cloudflare Clairic 11-18, OpenAI covert underperformance 11-04).'
+  Lobsters:
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 0
+    urls: []
+    notes: only a 2018 arXiv re-post.
   GitHub Trending:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: undated.
   TechCrunch:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 1
+    posts_found: 6
     urls:
-    - https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
-    notes: dates-recording and smart-bandages pieces not used.
+    - https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+    - https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
+    - https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+    - https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+    - https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/
+    - https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+    notes: AWS Claude on-prem (12-01) URL 404s despite being in feed - recheck tomorrow. Humphries sketchbook story covered 11-25.
   CNBC:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 4
     urls:
-    - https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html
-    - https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html
-    - https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html
-    - https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html
-    notes: Anthropic stock +3-4% premarket 11-30 (not linked to crypto story by CNBC; not used).
+    - https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+    - https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html
+    - https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html
+    - https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html
+    notes: Anthropic +~16% 11-30 close.
   The Register:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 2
+    posts_found: 7
     urls:
-    - https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215
-    - https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239
+    - https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605
+    - https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631
+    - https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261
+    - https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464
+    - https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365
+    - https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478
+    - https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498
     notes: Sweep URLs truncate the numeric ID; take full URL from sweep.json.
   The Guardian:
     last_success: '2026-11-23'
-    consecutive_failures: 6
+    consecutive_failures: 7
     posts_found: 0
     urls: []
-    notes: both RSS feeds 403 "Forbidden" (9 bytes) again on 11-30.
+    notes: both RSS feeds 403 "Forbidden" (9 bytes) again on 12-01.
   The Verge:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 2
+    urls:
+    - https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach
+    - https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop
+    notes: Samsung Recompose, AO3 outage; not used.
+  MIT Technology Review:
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides
-    notes: Samsung Recompose, AO3 outage; not used.
-  MIT Technology Review:
-    last_success: '2026-11-30'
-    consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: learn-from-AI essay, Zurich physical AI not used.
+    - https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+    notes: Riemann what-now essay not used.
   Phoronix:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: Linux 7.4-rc5 article 403; not used.
+    notes: CUDA-Oxide, RPi daily ISOs 403; not used.
   Ars Technica:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: not used.
   Nieman Lab:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-24.
+    notes: Siri publishers (used via TC).
   BBC News:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.bbc.co.uk/news/articles/c6174w90yr4eo
-    notes: Nvidia Asia explainer, SpaceX dup; not used.
+    - https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o
+    notes: Anthropic encryption explainer, DWP not used.
   Microsoft Security Blog:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: 11-29 item not used.
+    notes: newest 11-29.
   Microsoft AI:
     last_success: '2026-11-18'
     consecutive_failures: 0
@@ -226,11 +239,12 @@ sources:
     notes: Two 10-23 items (Jão concert film) — not AI. Not swept 10-29.
     urls: []
   Mistral:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 11-05.
+    posts_found: 1
+    urls:
+    - https://mistral.ai/news/mistral-multimodal-embed/
+    notes: Voxtral Transcribe 3 deep dive not used.
   Sydney Morning Herald:
     last_success: '2026-10-19'
     consecutive_failures: 5
@@ -251,18 +265,18 @@ sources:
     notes: Not swept today. Not swept 10-29.
     urls: []
   Tom's Hardware:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: NK chatbot 404; nothing used.
+    notes: nothing used.
   Wired:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 2
     urls:
-    - https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/
-    - https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/
+    - https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/
+    - https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/
     notes: optical chip feature not used.
   UK AISI:
     last_success: '2026-10-31'
@@ -289,18 +303,18 @@ sources:
     urls: []
     notes: NEW. CARLIY0S report (10-21, JSON-LD) — the open primary behind The Information's Claude/Grok banks story. Not swept 10-29.
   Hugging Face blog:
-    last_success: '2026-11-30'
-    consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: Arm edge-AI post not used.
-  Simon Willison:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://simonwillison.net/2026/Nov/29/lennys-podcast/
-    notes: datasette releases + code-driven illustrations (11-28) not used.
+    - https://huggingface.co/blog/allenai/olmicro
+    notes: Granite Docling V2, AutoFA, State of OS not used.
+  Simon Willison:
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 0
+    urls: []
+    notes: 11-30 Week Progress not used.
   Ny Teknik:
     last_success: '2026-10-24'
     consecutive_failures: 2
@@ -309,12 +323,12 @@ sources:
     notes: NEW. TT wire carrying SR Ekot's Regeringskansliet ChatGPT/Claude block (10-23). sverigesradio.se 403s every UA (Akamai). Swedish — translated, labelled. Not swept 10-29.
     error: RSS 404 (both my sweep and the agent)
   GOV.UK:
-    last_success: '2026-11-25'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks
-    notes: NCSC agentic-attack blog (11-24), found via TechCrunch href.
+    - https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai
+    notes: NEW.
   FT / Bloomberg / The Information:
     last_success: null
     consecutive_failures: 23
@@ -324,15 +338,13 @@ sources:
     error: paywalled; discovery only (Information carried the Astra distillation scoop, cited via Reuters)
   LessWrong:
     consecutive_failures: 0
-    last_success: '2026-11-30'
-    posts_found: 2
-    urls:
-    - https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy
-    - https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic
-    notes: SURA/Vitalik, differential acceleration posts not used.
+    last_success: '2026-12-01'
+    posts_found: 0
+    urls: []
+    notes: Amodei-pause post, Claude hobbies not used.
   Redwood Research:
     consecutive_failures: 0
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     posts_found: 0
     urls: []
     notes: newest 11-17.
@@ -357,17 +369,18 @@ sources:
     urls: []
     notes: 6 in window, religion - not AI.
   One Useful Thinking:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 11-09 (RSS).
+    posts_found: 1
+    urls:
+    - https://www.oneusefulthing.org/p/the-organizational-ai-gap
+    notes: newest 11-30 (RSS).
   Overflow:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-27.
+    notes: 12-01 podcast page not used.
   Reuters via Indian Express:
     last_success: '2026-11-27'
     consecutive_failures: 0
@@ -381,11 +394,12 @@ sources:
     urls: []
     notes: IPO explainers; Reuters Chinese-AI disclosure exclusive (msn, 0p) not used.
   Engadget:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: nothing used.
+    posts_found: 1
+    urls:
+    - https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/
+    notes: Apple 481 trade secrets not used.
   GitHub Blog:
     last_success: '2026-11-19'
     consecutive_failures: 0
@@ -393,19 +407,17 @@ sources:
     urls: []
     notes: nothing in window.
   404 Media:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-28.
+    notes: not used.
   Fortune:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 2
-    urls:
-    - https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/
-    - https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/
-    notes: Huang succession, Tilly Norwood, OCBC not used.
+    posts_found: 0
+    urls: []
+    notes: not used.
   Kotaku:
     last_success: '2026-10-31'
     consecutive_failures: 0
@@ -470,11 +482,12 @@ sources:
     urls: []
     notes: not swept today.
   YouTube transcripts:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: 0 new transcripts (yt-fetch 11-30 found only Shorts). APTd0tHbtuU (All-In poker) off-topic, skipped.
+    posts_found: 1
+    urls:
+    - https://www.youtube.com/watch?v=ZDxLU9gbQ1U
+    notes: 1 new (Tom Lee 9:19 Squawk Box). yt-fetch 12-01 still running at 10:15 ET (checking a Huang stakeout video); not waited for.
   Thinking Machines:
     last_success: '2026-11-21'
     consecutive_failures: 0
@@ -531,11 +544,13 @@ sources:
     - https://research.meta.ai/blog/muse-ember
     notes: Muse Ember used.
   claude.com:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: blog newest 11-24.
+    posts_found: 2
+    urls:
+    - https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+    - https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
+    notes: resources/articles newest 11-30.
   Wired / CBS / independent blogs:
     last_success: '2026-11-12'
     consecutive_failures: 0
@@ -620,7 +635,7 @@ sources:
     urls: []
     notes: DCA residual-connections post (ICML 2025 paper, page undated) not used.
   Google Project Zero:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
@@ -639,7 +654,7 @@ sources:
     urls: []
     notes: not needed today.
   Federal Reserve:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
@@ -798,7 +813,7 @@ sources:
     - https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/
     notes: NEW (via HN). Agent Duel Neon projection.
   Rest of World:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
@@ -811,7 +826,7 @@ sources:
     - https://architectlabs.com/blog/frostbite
     notes: first cited 11-20.
   Techdirt:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
@@ -831,11 +846,11 @@ sources:
     - https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/
     notes: NEW. Cairn zero-day report (CJ Moses), found via Register/Bleeping href.
   BleepingComputer:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+    - https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/
     notes: pCloud Pass hack, Cacti 0-day, College Board not used (non-AI).
   Dragos:
     last_success: '2026-11-21'
@@ -845,12 +860,12 @@ sources:
     - https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens
     notes: NEW. HD Moore canary study (11-19), via Ars href.
   Semafor:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 2
     urls:
-    - https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears
-    - https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign
+    - https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws
+    - https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace
     notes: Africa AI cost, China factory profits not used.
   Math blogs (Tao / Aaronson / Vakil):
     last_success: '2026-11-21'
@@ -862,11 +877,11 @@ sources:
     - https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
     notes: NEW. Aaronson comment section has commenter claims (Masullo errata) - do not attribute to Aaronson.
   Zvi:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: 'Monthly roundup #48 not used.'
+    notes: perplexity post (11-30) not used; Pachocki post covered 11-30.
   Together AI:
     last_success: '2026-11-22'
     consecutive_failures: 0
@@ -887,18 +902,18 @@ sources:
     - https://phala.com/posts/phala-november-preliminary-incident-report
     notes: Nov 10 report, cited as context via OpenRouter list.
   Import AI:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-23.
+    notes: 483 (11-30) not used.
   Schneier on Security:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html
-    notes: squid only.
+    - https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html
+    notes: Will AI Break Cryptography This Week (11-30) not used.
   The Indian Express:
     last_success: '2026-11-26'
     consecutive_failures: 0
@@ -913,11 +928,11 @@ sources:
     urls:
     - https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html
   Platformer:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-24.
+    notes: not used.
   OpenAI math repo (GitHub):
     last_success: '2026-11-27'
     consecutive_failures: 0
@@ -1007,28 +1022,63 @@ sources:
     - https://eprint.iacr.org/2026/3020
     notes: NEW (via HN). Received 11-24, approved 11-27.
   Indian Express:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: Siren explainer (covered 11-25), Anthropic sabotage denial (covered 11-29) not used.
+    notes: delay + OpenAI explainers; not used.
   Drew Breunig:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 11-27.
   Scott Aaronson:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://scottaaronson.blog/?p=10387
-    notes: NEW. RSS https://scottaaronson.blog/?feed=rss2 (quote the URL in zsh). 11-27 post missed by 11-29 run.
+    - https://scottaaronson.blog/?p=10405
+    notes: RSS ?feed=rss2.
   Lattice Frontier / CIRG:
-    last_success: '2026-11-30'
+    last_success: '2026-12-01'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://latticefrontier.org/
-    notes: NEW. Watch for Anthropic cryptanalysis primary.
+    - https://cirg.org/statements/1/
+    notes: Statement 1 published 11-30.
+  Dario Amodei (darioamodei.com):
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+    notes: NEW. No RSS seen; date from <time dateTime>.
+  Anthropic GitHub (formal-math):
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://github.com/anthropics/formal-math/tree/main/lattices
+    notes: NEW. api.github.com commits?path=lattices dates the drop.
+  Grok (SpaceXSI):
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://grok.com/news/cursor-is-now-grok-build
+    notes: NEW. Cursor rebrand primary.
+  George Hotz:
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
+    notes: NEW (via HN).
+  Daniel Lemire:
+    last_success: '2026-12-01'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+    notes: NEW (via HN).
