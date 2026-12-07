@@ -1,205 +1,205 @@
-last_run_date: '2026-12-06'
-last_summary_file: content/newsdigests/2026-12-06-daily-digest.md
-notes: 'Window on/after 2026-12-05 (UTC) minus 11-28..12-05 digest URLs (283). 1 new transcript (Theo DkNUoPbqdQ4). 27 refs (26 blog, 1 video). Lead: Anthropic+OpenAI joint crypto statement (they were the
-  NSA-warning labs, PQC migration to H1 2027); reaction (TC/Tufekci, BBC/Burnham, Gizmodo, Zvi/CIRG, Cook N/3 rumor); bitcoin <$41k, Binance $10M; MI6 Metreweli Doha speech; NYT China Artex intrusions;
-  Nvidia 10-Q delay + Megaspeed transcript; Gallup AI skills last; data-center ballot losses; notetaker lawsuits. Guardian 403; Axios 404; hnrss 502. Haiku fetchers found nothing new beyond own sweep. Verifier
-  59 spans, 0 misses. 26/27 refs HTTP 200 (Phoronix 403 to curl). Scripts in /tmp/dd1206-scripts.'
+last_run_date: '2026-12-07'
+last_summary_file: content/newsdigests/2026-12-07-daily-digest.md
+notes: 'Window on/after 2026-12-06 (UTC) minus 11-29..12-06 digest URLs (309). 2 new transcripts (Altman a16z, Musk Tim Pool). 33 refs (31 blog, 2 video). Lead: Reuters NSA weighing clearances/first-look
+  rules, labs already paused (Anthropic since Oct); Altman a16z "government correctly decided"; Pachocki MIT TR stopping point; Akamai/Vitalik/Register cooling takes; bitcoin back >$48k; Blanche no evidence
+  + Alice Huang FARA; Yle $108M Nvidia to Russia; Murthy entry-level hiring; FBI ARTEX advisory. yt-fetch ran late (started 08:16, last transcript 09:27). Guardian 403; Axios 404; Phoronix 403. Haiku fetchers
+  found only Cursor changelog beyond own sweep. Verifier 82 spans, 0 misses. 33/33 refs HTTP 200. Scripts in /tmp/dd1207-scripts.'
 sources:
   Anthropic:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 1
-    urls:
-    - https://www.anthropic.com/news/joint-statement-cryptography
-    notes: Joint crypto statement under /news (12-05). research/engineering/claude.com nothing new.
+    posts_found: 0
+    urls: []
+    notes: news newest 12-05, research 12-04, engineering 11-25, claude.com/blog 12-03.
   OpenAI Alignment (misalignment reports):
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: RSS newest 11-12.
   claude.dev:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: newest 11-24.
+    notes: not re-polled; newest 11-24 as of 12-06.
   Jack Clark / Import AI:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 11-30.
   OpenAI:
-    last_success: '2026-12-06'
-    consecutive_failures: 0
-    posts_found: 1
-    urls:
-    - https://openai.com/index/joint-statement-recent-advances-cryptography
-    notes: Pillsbury customer story not used.
-  Google:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: Keyword/AI/dev feeds newest 12-03.
+    notes: RSS newest 12-05.
+  Google:
+    last_success: '2026-12-07'
+    consecutive_failures: 0
+    posts_found: 0
+    urls: []
+    notes: Keyword/dev newest 12-03, AI 11-20; Gemini API mid-conversation post (HN 12-06) dated 12-03.
   Google Cloud Blog:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-04.
   PyTorch Foundation:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-04.
   DeepMind:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: RSS newest 12-01.
   NVIDIA:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: blogs/nvidianews newest 12-03, developer newest 12-04.
+    notes: blogs/nvidianews newest 12-03, developer newest 12-04 (dev RSS Cloudflare-challenged to curl).
   Cursor:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 11-13.
+    posts_found: 1
+    urls:
+    - https://cursor.com/changelog/multiplayer-slack
+    notes: Blog newest 11-13; changelog item dated Dec 7 on listing. Cursor is now Grok Build.
   BAIR:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: fantasticml (12-05) already used 12-05.
+    notes: newest 12-05.
   One Useful Thing:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: RSS newest 11-30.
   Addy Osmani:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: Medium newest 08-22.
   Stack Overflow:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-04.
   Rundown:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 12-04.
+    posts_found: 1
+    urls:
+    - https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai
+    notes: Cites Axios NSA-vetting report (Axios feed 404).
   Hacker News:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 3
+    posts_found: 2
     urls:
-    - https://tornikeo.com/your-attention-costs-100k
-    - https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
-    - https://www.johndcook.com/blog/2026/12/05/dlp-attack/
-    notes: 'hnrss 502; Algolia created_at_i>1796428800 (2026-12-05T00:00Z), points>50. Not used: int08h P-256 (page 12-04), OpenSSH P-384 default commit (12-03) + ML-DSA composite, EFF STOP CSAM (12-04),
-      So8res Anthropic critique (11-19), mcpfs (12-01), OpenEMR (Nov), Mistral Vibe (11-15), bitter lesson memory (12-02), silent overrides (12-02), Plato''s Key (11-25), Claude Coke (12-03), Claude drone
-      (undated), CTV Canada (body unextractable), latinamericanpost 403.'
+    - https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+    - https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+    notes: 'Algolia created_at_i>1796515200 (2026-12-06T00:00Z), points>40. Out of window: CNAS Sovereign Agents (11-03), New Republic Lutnick (12-03), SQLite hackernoon (12-04), vectoral honeypot (12-05),
+      kim-em Poincare (12-05), doubleai (11-11), matduggan (11-13), Gemini API (12-03), MAI Transcribe (12-03). Not used: Tencent HY math (HTTP 567), IAS Lean singularities (403), tweets (Claude bug-report
+      tokens, Opus 5.5 42.8%, OpenAI CFO ad run rate), ecdlp.live, local models, LLM UI smells gist (via Simon).'
   Lobsters:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: carette.xyz Xe3 vs M2 bf16 (12-06) not used.
+    notes: carette Xe3 bf16 (12-06), goose AGENTS.md test (fetch timed out), Buttondown vibe-code (12-02) not used.
   GitHub Trending:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: undated; Strata/omlx/chrome-devtools-mcp/icm-architect/unsloth not used.
+    notes: undated; icm-architect/Strata/openui/basalt/magnitude/Decepticon not used.
   TechCrunch:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 3
     urls:
-    - https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-    - https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
-    - https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
-    notes: '"Jensen Huang does not recall" (dup of NPR 12-05) not used.'
+    - https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+    - https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+    - https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/
+    notes: Blanche (dup CNBC), SNL Huang, Motional not used.
   CNBC:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 6
+    posts_found: 4
     urls:
-    - https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html
-    - https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html
-    - https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html
-    - https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html
-    - https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html
-    - https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html
-    notes: BAAJA permitting law, cyberattacks on health data, China clean tech not used.
+    - https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html
+    - https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html
+    - https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html
+    - https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html
+    notes: 12-06 crypto speed-up (dup of 12-06 statement), health cyberattacks, Cramer, SpaceX/Tesla merger not used.
   The Register:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: MPs AI infra (12-05, seen 12-05), Lisp machines not used.
+    posts_found: 3
+    urls:
+    - https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563
+    - https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871
+    - https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655
+    notes: Kettle crypto podcast, LG battery cyberattack not used.
   The Guardian:
     last_success: '2026-11-23'
-    consecutive_failures: 12
+    consecutive_failures: 13
     posts_found: 0
     urls: []
     notes: RSS 403 Forbidden (AI + tech feeds) again.
   The Verge:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-    notes: Odyssey/Oliver Cameron Decoder, Palantir party backlash not used.
+    - https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+    notes: YouTube AI music (dup of TC 12-06), AI paranoia/Shrek not used.
   MIT Technology Review:
-    last_success: '2026-12-06'
-    consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: newest 12-04.
-  Phoronix:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.phoronix.com/news/FreeBSD-15.2-RC2
-    notes: 403 to curl; summarized from RSS description.
-  Ars Technica:
-    last_success: '2026-12-06'
+    - https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+    notes: Pachocki interview used; The Download not used.
+  Phoronix:
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: TikTok looksmaxxing (Wired repost of Nov CCDH report), China space weapon not used.
+    notes: QEMU AI contributions / Linux 7.4-rc6 AI bug fixes 403 to curl, not used.
+  Ars Technica:
+    last_success: '2026-12-07'
+    consecutive_failures: 0
+    posts_found: 0
+    urls: []
+    notes: nothing AI in window.
   Nieman Lab:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-03.
   BBC News:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.bbc.co.uk/news/articles/ckreg03197ygo
-    notes: Huang revelations (12-05 02:08) and Tallinn video (used 12-05) not used.
+    - https://www.bbc.co.uk/news/articles/c60mdjxzvrero
+    notes: India chips not used.
   Microsoft Security Blog:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
@@ -229,11 +229,11 @@ sources:
     notes: Two 10-23 items (Jão concert film) — not AI. Not swept 10-29.
     urls: []
   Mistral:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: RSS newest 12-03; Vibe product page (HN 12-05) dated 11-15, not used.
+    notes: RSS newest 12-03.
   Sydney Morning Herald:
     last_success: '2026-10-19'
     consecutive_failures: 5
@@ -254,18 +254,19 @@ sources:
     notes: Not swept today. Not swept 10-29.
     urls: []
   Tom's Hardware:
-    last_success: '2026-12-06'
-    consecutive_failures: 0
-    posts_found: 0
-    urls: []
-    notes: Hisense fingerprinting, Claude car diagnosis (seen 12-05) not used.
-  Wired:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
-    notes: NSA explainer not used.
+    - https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
+    notes: Claude drone (12-07), AI HDD materials not used.
+  Wired:
+    last_success: '2026-12-07'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/
+    notes: Graff Huang piece used.
   UK AISI:
     last_success: '2026-10-31'
     consecutive_failures: 0
@@ -291,18 +292,18 @@ sources:
     urls: []
     notes: NEW. CARLIY0S report (10-21, JSON-LD) — the open primary behind The Information's Claude/Grok banks story. Not swept 10-29.
   Hugging Face blog:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-04.
   Simon Willison:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://simonwillison.net/2026/Dec/5/datasette-agent/
-    notes: Joint-statement quote post, datasette-llm 0.2a0, Lessig quote not used.
+    - https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+    notes: Datasette Apps (Advent day 6) not used.
   Ny Teknik:
     last_success: '2026-10-24'
     consecutive_failures: 2
@@ -325,13 +326,13 @@ sources:
     error: paywalled; discovery only (Information carried the Astra distillation scoop, cited via Reuters)
   LessWrong:
     consecutive_failures: 0
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     posts_found: 0
     urls: []
-    notes: Frontpage items in window are 11-19 (So8res linkpost), 12-03 (Apollo RL dynamics), 12-04 (Knuth) by GraphQL postedAt; none used.
+    notes: 'Frontpage: Pangram bounty (Ruby, 12-07) used; Knuth, RL dynamics, Current AIs beat you on benchmarks, Seven Virtues not used.'
   Redwood Research:
     consecutive_failures: 0
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     posts_found: 0
     urls: []
     notes: newest 12-02.
@@ -356,26 +357,25 @@ sources:
     urls: []
     notes: 6 in window, religion - not AI.
   One Useful Thinking:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: RSS newest 11-30.
   Overflow:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: newest 12-04.
   Reuters via Indian Express:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 3
+    posts_found: 2
     urls:
-    - https://indianexpress.com/article/technology/tech-news-technology/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats-10993586/
-    - https://indianexpress.com/article/technology/tech-news-technology/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts-10993593/
-    - https://indianexpress.com/article/technology/tech-news-technology/aided-by-ai-china-is-said-to-have-hacked-several-us-agencies-10993597/
-    notes: NYT China/Artex piece also carried. Take IDs from sweep.json, never hand-type.
+    - https://indianexpress.com/article/technology/tech-news-technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-10995438/
+    - https://indianexpress.com/article/technology/artificial-intelligence/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children-10994671/
+    notes: NYT AI toys also via IE. Nadella playbook, Pillowfort, Meta Muse phone not used. Take IDs from sweep.json.
   Bing News RSS (discovery):
     last_success: '2026-11-18'
     consecutive_failures: 0
@@ -383,11 +383,11 @@ sources:
     urls: []
     notes: IPO explainers; Reuters Chinese-AI disclosure exclusive (msn, 0p) not used.
   Engadget:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: how-to/explainer items only.
+    notes: explainers only.
   GitHub Blog:
     last_success: '2026-11-19'
     consecutive_failures: 0
@@ -395,19 +395,19 @@ sources:
     urls: []
     notes: nothing in window.
   404 Media:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
     notes: nothing AI.
   Fortune:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 2
     urls:
-    - https://fortune.com/2026/12/06/employers-communication-skills-entry-level-hires-ai-gallup/
-    - https://fortune.com/2026/12/06/data-center-ballot-measures-voters-tariffs-community-benefits-prism-power/
-    notes: Hinge CEO AI time block not used.
+    - https://fortune.com/2026/12/07/ai-encryption-threat-akamai-ceo-tom-leighton/
+    - https://fortune.com/2026/12/07/ai-agents-in-control-kuse-cisco/
+    notes: Music industry AI, AI leverage op-ed not used.
   Kotaku:
     last_success: '2026-10-31'
     consecutive_failures: 0
@@ -472,12 +472,14 @@ sources:
     urls: []
     notes: not swept today.
   YouTube transcripts:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
-    posts_found: 1
+    posts_found: 2
     urls:
-    - https://www.youtube.com/watch?v=DkNUoPbqdQ4
-    notes: Theo "Your prompts should feel delusional", 23:39, 5.1k words, read in full.
+    - https://www.youtube.com/watch?v=oXqDllZfe5g
+    - https://www.youtube.com/watch?v=JtqP8AufO64
+    notes: Altman a16z 46:29 (8.6k words, read in full; speaker turns ambiguous, canary/pitch lines are the host). Musk Tim Pool 1:34 on official @timpool channel; captions machine-translated, read keyword
+      windows, quoted sparingly.
   Thinking Machines:
     last_success: '2026-11-21'
     consecutive_failures: 0
@@ -803,11 +805,11 @@ sources:
     - https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/
     notes: NEW (via HN). Agent Duel Neon projection.
   Rest of World:
-    last_success: '2026-12-04'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/
+    - https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/
     notes: not used.
   Architect Labs:
     last_success: '2026-11-20'
@@ -853,14 +855,14 @@ sources:
     - https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens
     notes: NEW. HD Moore canary study (11-19), via Ars href.
   Semafor:
-    last_success: '2026-12-05'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 3
     urls:
-    - https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat
-    - https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony
-    - https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai
-    notes: director piece says "told senators Tuesday" - hearing was Thursday; not repeated.
+    - https://www.semafor.com/article/12/06/2026/openai-anthropic-to-speed-up-cryptography-efforts
+    - https://www.semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade
+    - https://www.semafor.com/article/12/07/2026/ai-upends-us-jobs-market-by-splitting-hiring-trends-based-on-experience
+    notes: Meta AI hardware, therapist AI columns not used.
   Math blogs (Tao / Aaronson / Vakil):
     last_success: '2026-11-21'
     consecutive_failures: 0
@@ -871,11 +873,11 @@ sources:
     - https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
     notes: NEW. Aaronson comment section has commenter claims (Masullo errata) - do not attribute to Aaronson.
   Zvi:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 1
     urls:
-    - https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography
+    - https://thezvi.substack.com/p/congress-roasts-jensen-huang
     notes: thezvi.substack.com/feed.
   Together AI:
     last_success: '2026-11-22'
@@ -1304,8 +1306,23 @@ sources:
     - https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
     notes: NEW (via HN). JSON-LD 12-05T04:46.
   Bleeping Computer:
-    last_success: '2026-12-06'
+    last_success: '2026-12-07'
+    consecutive_failures: 0
+    posts_found: 2
+    urls:
+    - https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+    - https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+    notes: FBI ARTEX + ArtexPot used; Exchange zero-day, TeamViewer, NRG, Liberty Mutual not used.
+  Schneier:
+    last_success: '2026-12-07'
     consecutive_failures: 0
     posts_found: 0
     urls: []
-    notes: Crypto statement, Mixpanel breach, GL.iNet reverse shells read, not used.
+    notes: Privacy Violations in LLMs (12-07) cites Dragos study already covered 11-21/22; not used.
+  Vitalik Buterin:
+    last_success: '2026-12-07'
+    consecutive_failures: 0
+    posts_found: 1
+    urls:
+    - https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+    notes: NEW (via HN).
